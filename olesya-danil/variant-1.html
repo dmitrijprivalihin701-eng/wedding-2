@@ -339,8 +339,8 @@ body{color:#493326;background:#e8ddce}
 .venv video,.venv .vposter{background:#e8ddce}
 .hero .photo-print{width:min(100%,390px)}</style><meta property="og:type" content="website"><meta property="og:title" content="Данил и Олеся — приглашение на свадьбу"><meta property="og:description" content="17 июля 2027 · Будем рады видеть вас на нашей свадьбе"><meta name="twitter:card" content="summary_large_image"></head>
 <body><button class="venv" id="envOv" aria-label="Открыть приглашение">
-  <img class="vposter" id="vPoster" alt="" src="envelope-trim-clean.jpg">
-  <video id="vVid" muted playsinline preload="auto" poster="envelope-trim-clean.jpg"></video>
+  <img class="vposter" id="vPoster" alt="" src="envelope-chocolate.jpg">
+  <video id="vVid" muted playsinline preload="auto" poster="envelope-chocolate.jpg"></video>
   
   
   <span class="vtxt"><p>Вам приглашение</p><b>Данил &amp; Олеся</b></span>
@@ -510,7 +510,7 @@ body{color:#493326;background:#e8ddce}
   const ov = document.getElementById('envOv'), v = document.getElementById('vVid'), poster = document.getElementById('vPoster');
   const hint = document.getElementById('env');
   const fast = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  v.src = 'envelope-trim-clean.mp4';
+  v.src = 'envelope-chocolate.mp4';
   document.body.classList.add('locked');
   let done = false;
   function finish() {
@@ -601,6 +601,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 }
 
 </script></body></html>
+
 
 
 
